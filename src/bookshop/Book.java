@@ -2,19 +2,19 @@ package bookshop;
 
 public class Book {
 
-    // Attributes
+    
     private int bookId;
     private String title;
     private String author;
     private double price;
     private int quantity;
 
-    // Default Constructor
+    
     public Book() {
 
     }
 
-    // Parameterized Constructor
+
     public Book(int bookId, String title, String author, double price, int quantity) {
         this.bookId = bookId;
         this.title = title;
@@ -23,7 +23,7 @@ public class Book {
         this.quantity = quantity;
     }
 
-    // Getter and Setter
+    
 
     public int getBookId() {
         return bookId;
@@ -65,7 +65,7 @@ public class Book {
         this.quantity = quantity;
     }
 
-    // Display Method
+    
     public void displayBook() {
         System.out.println("Book ID : " + bookId);
         System.out.println("Title : " + title);
