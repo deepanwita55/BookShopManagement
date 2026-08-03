@@ -2,12 +2,11 @@ package bookshop;
 
 public class Customer {
 
-    // Attributes
+    
     private int customerId;
     private String customerName;
     private String phoneNumber;
 
-    // Default Constructor
     public Customer() {
 
     }
@@ -36,7 +35,7 @@ public class Customer {
         this.phoneNumber = phoneNumber;
     }
 
-    // Parameterized Constructor
+    
     public Customer(int customerId, String customerName, String phoneNumber) {
 
         this.customerId = customerId;
@@ -45,7 +44,7 @@ public class Customer {
 
     }
 
-    // Display Method
+    
     public void displayCustomer() {
 
         System.out.println("Customer ID : " + customerId);
