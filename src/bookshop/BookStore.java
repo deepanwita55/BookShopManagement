@@ -4,15 +4,15 @@ import java.util.ArrayList;
 
 public class BookStore {
 
-    // ArrayList to store books
+
     private ArrayList<Book> bookList;
 
-    // Default Constructor
+    
     public BookStore() {
         bookList = new ArrayList<>();
     }
 
-    // Add Book
+    
     public void addBook(Book book) {
 
         bookList.add(book);
@@ -21,7 +21,7 @@ public class BookStore {
 
     }
 
-    // View All Books
+
     public void viewBooks() {
 
         if (bookList.isEmpty()) {
@@ -35,7 +35,7 @@ public class BookStore {
         }
     }
 
-    // Search Book
+    
     public Book searchBook(int bookId) {
 
         for (Book book : bookList) {
@@ -48,7 +48,7 @@ public class BookStore {
         return null;
     }
 
-    // Update Book
+    
     public boolean updateBook(int bookId, String title, String author, double price, int quantity) {
 
         Book book = searchBook(bookId);
@@ -66,7 +66,7 @@ public class BookStore {
         return false;
     }
 
-    // Delete Book
+    
     public boolean deleteBook(int bookId) {
 
         Book book = searchBook(bookId);
@@ -79,7 +79,7 @@ public class BookStore {
         return false;
     }
 
-    // Buy Book
+    
     public boolean buyBook(int bookId, int quantity) {
 
         Book book = searchBook(bookId);
