@@ -2,14 +2,14 @@ package bookshop;
 
 public class Bill {
 
-    // Attributes
+
     private int billId;
     private Customer customer;
     private Book book;
     private int quantity;
     private double totalAmount;
 
-    // Default Constructor
+    
     public Bill() {
 
     }
@@ -54,7 +54,7 @@ public class Bill {
         this.totalAmount = totalAmount;
     }
 
-    // Parameterized Constructor
+
     public Bill(int billId, Customer customer, Book book, int quantity, double totalAmount) {
 
         this.billId = billId;
@@ -65,7 +65,7 @@ public class Bill {
 
     }
 
-    // Display Bill
+    
     public void displayBill() {
 
         System.out.println("\n========== BILL ==========");
