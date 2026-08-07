@@ -10,8 +10,8 @@ public Bookstore() {
     this.salesHistory = new ArrayList<>();
 
 
-    bookList.add(new Book(101, "Himu Amader Himu", "Humayun Ahmed", 250.0, 15));
-    bookList.add(new Book(102, "Misir Ali Samagra", "Humayun Ahmed", 450.0, 10));
+    bookList.add(new Book(101, "Opekkha", "Humayun Ahmed", 250.0, 15));
+    bookList.add(new Book(102, "Amar Ache Jol", "Humayun Ahmed", 450.0, 10));
     bookList.add(new Book(103, "Deyal", "Humayun Ahmed", 320.0, 8));
     bookList.add(new Book(104, "Shesher Kobita", "Rabindranath Tagore", 200.0, 12));
     bookList.add(new Book(105, "Gitanjali", "Rabindranath Tagore", 180.0, 20));
